@@ -1,0 +1,23 @@
+<div class="container mt-5">
+  <div class="row justify-content-center">
+    <div class="col-md-6">
+      <div class="card shadow p-4">
+        <h3 class="text-center text-danger mb-4">
+          ELIMINAR DOMÉSTICO
+        </h3>
+        <div class="mb-3">
+          <label class="form-label">ID del doméstico</label>
+          <input type="number"
+                 class="form-control"
+                 placeholder="Ingresa el ID"
+                 [(ngModel)]="idDomestico">
+        </div>
+        <div class="d-grid">
+          <button class="btn btn-danger" (click)="eliminar()">
+            <i class="bi bi-trash me-2"></i> ELIMINAR
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

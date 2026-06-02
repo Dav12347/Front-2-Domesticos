@@ -1,0 +1,56 @@
+<div class="container mt-5">
+  <div class="row justify-content-center">
+    <div class="col-md-6">
+      <div class="card shadow p-4">
+        <h3 class="text-center text-info mb-4">
+          BUSCAR DOMÉSTICO
+        </h3>
+        <div class="mb-3">
+          <label class="form-label">ID del doméstico</label>
+          <input type="number"
+                 class="form-control"
+                 placeholder="Ingresa el ID"
+                 [(ngModel)]="idDomestico">
+        </div>
+        <div class="text-center">
+          <button class="btn btn-info px-4" (click)="buscar()">
+            <i class="bi bi-search me-2"></i> BUSCAR
+          </button>
+        </div>
+      </div>
+      @if (domestico) {
+        <div class="card mt-4 shadow p-4">
+          <h5 class="text-success text-center mb-3">
+            RESULTADO ENCONTRADO
+          </h5>
+          <table class="table table-bordered">
+            <tr>
+              <th>ID</th>
+              <td>{{ domestico.idDomestico }}</td>
+            </tr>
+            <tr>
+              <th>Nombre</th>
+              <td>{{ domestico.nombre }}</td>
+            </tr>
+            <tr>
+              <th>Tipo</th>
+              <td>{{ domestico.tipo }}</td>
+            </tr>
+            <tr>
+              <th>Cantidad</th>
+              <td>{{ domestico.cantidad }}</td>
+            </tr>
+            <tr>
+              <th>Material</th>
+              <td>{{ domestico.material }}</td>
+            </tr>
+            <tr>
+              <th>Precio</th>
+              <td>{{ domestico.precio }}</td>
+            </tr>
+          </table>
+        </div>
+      }
+    </div>
+  </div>
+</div>

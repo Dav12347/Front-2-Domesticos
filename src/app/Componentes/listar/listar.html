@@ -1,0 +1,37 @@
+<div class="container mt-5">
+    <div class="card shadow">
+        <div class="card-header text-center">
+            <h3>listar de Domésticos</h3>
+        </div>
+        <div class="card-body">
+            <table class="table table-bordered table-hover">
+                <thead class="table-dark">
+                    <tr>
+                        <th>ID</th>
+                        <th>Nombre</th>
+                        <th>Tipo</th>
+                        <th>Cantidad</th>
+                        <th>Material</th>
+                        <th>Precio</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                   @for (d of domesticos; track d.idDomestico) {
+
+<tr>
+    <td>{{d.idDomestico}}</td>
+    <td>{{d.nombre}}</td>
+    <td>{{d.tipo}}</td>
+    <td>{{d.cantidad}}</td>
+    <td>{{d.material}}</td>
+    <td>{{d.precio}}</td>
+</tr>
+}
+
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
